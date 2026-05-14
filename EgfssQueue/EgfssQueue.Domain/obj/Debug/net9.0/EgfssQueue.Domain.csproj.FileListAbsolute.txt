@@ -1,0 +1,11 @@
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Domain\bin\Debug\net9.0\EgfssQueue.Domain.deps.json
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Domain\bin\Debug\net9.0\EgfssQueue.Domain.dll
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Domain\bin\Debug\net9.0\EgfssQueue.Domain.pdb
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Domain\obj\Debug\net9.0\EgfssQueue.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Domain\obj\Debug\net9.0\EgfssQueue.Domain.AssemblyInfoInputs.cache
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Domain\obj\Debug\net9.0\EgfssQueue.Domain.AssemblyInfo.cs
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Domain\obj\Debug\net9.0\EgfssQueue.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Domain\obj\Debug\net9.0\EgfssQueue.Domain.dll
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Domain\obj\Debug\net9.0\refint\EgfssQueue.Domain.dll
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Domain\obj\Debug\net9.0\EgfssQueue.Domain.pdb
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Domain\obj\Debug\net9.0\ref\EgfssQueue.Domain.dll

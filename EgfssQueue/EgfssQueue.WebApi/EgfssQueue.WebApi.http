@@ -1,0 +1,6 @@
+@EgfssQueue.WebApi_HostAddress = http://localhost:5172
+
+GET {{EgfssQueue.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

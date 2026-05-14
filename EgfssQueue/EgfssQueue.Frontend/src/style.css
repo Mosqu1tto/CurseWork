@@ -1,0 +1,390 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&family=Open+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Цвета ef-pmr.org */
+  --red-accent: #a3151a;
+  --dark-blue: #004b8d;
+  --text-dark: #333333;
+  --text-gray: #666666;
+  --link-blue: #0056b3;
+  --bg-gray: #f5f5f5;
+  --bg-nav: #eeeeee;
+  --white: #ffffff;
+  --border-color: #dcdcdc;
+
+  --font-serif: 'PT Serif', 'Times New Roman', serif;
+  --font-sans: 'Open Sans', Arial, Tahoma, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-gray);
+  color: var(--text-dark);
+  line-height: 1.6;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--link-blue);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--red-accent);
+  text-decoration: underline;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ══════════════════════════════════════════
+   HEADER — точная копия ef-pmr.org
+   ══════════════════════════════════════════ */
+
+/* Верхняя синяя полоса */
+.header-top {
+  background: var(--dark-blue);
+  color: white;
+  font-size: 12px;
+  padding: 5px 0;
+}
+.header-top-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 20px;
+}
+.header-top a {
+  color: rgba(255,255,255,0.85);
+  font-size: 12px;
+}
+.header-top a:hover {
+  color: white;
+  text-decoration: none;
+}
+
+/* Основная шапка */
+.header-main {
+  background: var(--white);
+  border-bottom: 1px solid var(--border-color);
+  padding: 15px 0;
+}
+.header-main-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-logo {
+  flex-shrink: 0;
+}
+.header-logo img {
+  height: 70px;
+}
+
+.header-title {
+  flex: 1;
+}
+.header-title h1 {
+  font-family: var(--font-serif);
+  color: var(--red-accent);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 2px;
+}
+.header-title p {
+  color: var(--text-gray);
+  font-size: 14px;
+}
+
+.header-contacts {
+  text-align: right;
+  flex-shrink: 0;
+}
+.header-contacts .phone {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+.header-contacts .phone-label {
+  font-size: 11px;
+  color: var(--text-gray);
+}
+
+/* Навигация */
+.header-nav {
+  background: var(--bg-nav);
+  border-bottom: 2px solid var(--border-color);
+}
+.header-nav-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+}
+.nav-link {
+  padding: 10px 16px;
+  color: var(--text-dark);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s;
+  border-bottom: 3px solid transparent;
+  display: block;
+}
+.nav-link:hover, .nav-link.router-link-active {
+  color: var(--red-accent);
+  background: rgba(0,0,0,0.03);
+  border-bottom-color: var(--red-accent);
+  text-decoration: none;
+}
+.nav-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+}
+
+/* ══════════════════════════════════════════
+   MAIN CONTENT
+   ══════════════════════════════════════════ */
+.main-content {
+  flex: 1;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 25px 20px;
+  width: 100%;
+}
+
+/* ══════════════════════════════════════════
+   CARDS (общий стиль для всех страниц)
+   ══════════════════════════════════════════ */
+.card {
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 3px;
+  padding: 25px 30px;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  font-family: var(--font-serif);
+  color: var(--red-accent);
+  font-size: 22px;
+  margin-bottom: 5px;
+  padding-left: 15px;
+  border-left: 4px solid var(--red-accent);
+}
+
+.card h3 {
+  font-family: var(--font-serif);
+  color: var(--text-dark);
+  font-size: 17px;
+  margin: 20px 0 10px;
+  padding-left: 12px;
+  border-left: 3px solid var(--red-accent);
+}
+
+/* ══════════════════════════════════════════
+   BUTTONS
+   ══════════════════════════════════════════ */
+.btn-primary {
+  background-color: var(--dark-blue);
+  color: var(--white);
+  border: none;
+  padding: 10px 22px;
+  font-size: 14px;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  text-decoration: none;
+  display: inline-block;
+}
+.btn-primary:hover {
+  background-color: #003a6e;
+  text-decoration: none;
+  color: white;
+}
+.btn-primary:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+
+.btn-red {
+  background-color: var(--red-accent);
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  font-size: 14px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: 600;
+  font-family: var(--font-sans);
+}
+.btn-red:hover {
+  background-color: #8a1015;
+}
+
+/* ══════════════════════════════════════════
+   FORMS (стиль ef-pmr.org)
+   ══════════════════════════════════════════ */
+.form-group {
+  margin-bottom: 16px;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--text-dark);
+}
+.req { color: var(--red-accent); }
+
+.input-control {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 3px;
+  font-size: 14px;
+  font-family: var(--font-sans);
+  box-sizing: border-box;
+  background: var(--white);
+}
+.input-control:focus {
+  outline: none;
+  border-color: var(--dark-blue);
+  box-shadow: 0 0 0 2px rgba(0,75,141,0.1);
+}
+
+/* ══════════════════════════════════════════
+   FOOTER — стиль ef-pmr.org
+   ══════════════════════════════════════════ */
+.footer {
+  background: #2d2d2d;
+  color: rgba(255,255,255,0.6);
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+  border-top: 3px solid var(--red-accent);
+}
+
+/* ══════════════════════════════════════════
+   UTILITY
+   ══════════════════════════════════════════ */
+.subtitle {
+  color: var(--text-gray);
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+.mt-20 { margin-top: 20px; }
+
+.loading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--dark-blue);
+  padding: 20px 0;
+  justify-content: center;
+}
+.spinner {
+  width: 18px; height: 18px;
+  border: 3px solid #cce4f7;
+  border-top-color: var(--dark-blue);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.error-msg {
+  background: #fdecea;
+  color: #721c24;
+  padding: 10px 14px;
+  border-radius: 3px;
+  border: 1px solid #f5c6cb;
+  margin: 10px 0;
+  font-size: 13px;
+}
+
+/* ══════════════════════════════════════════
+   RESPONSIVE
+   ══════════════════════════════════════════ */
+@media (max-width: 768px) {
+  .app-container { padding-bottom: 65px; /* Space for bottom bar */ }
+  .header-top { display: none; } /* Скрываем верхнюю синюю полосу на мобильном */
+  .header-main-inner { flex-direction: column; text-align: center; gap: 8px; padding: 15px; }
+  .header-contacts { text-align: center; margin-top: 5px; }
+  
+  /* Bottom Bar Navigation */
+  .header-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    border-top: 1px solid var(--border-color);
+    border-bottom: none;
+    z-index: 1000;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
+  }
+  .header-nav-inner {
+    display: flex;
+    justify-content: space-around;
+    padding: 0;
+    margin: 0;
+  }
+  .nav-link {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 0;
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--text-gray);
+    border-bottom: none !important;
+    flex: 1;
+    gap: 4px;
+  }
+  .nav-link:hover, .nav-link.router-link-active {
+    color: var(--red-accent);
+    background: transparent;
+  }
+  .nav-icon {
+    display: block !important;
+    width: 24px;
+    height: 24px;
+  }
+
+  /* Cards & Layout */
+  .main-content { padding: 15px 10px; }
+  .card, .profile-card, .login-card, .register-card { 
+    padding: 20px 15px; 
+    border-radius: 0; 
+    border-left: none; 
+    border-right: none; 
+    box-shadow: none;
+    margin: 0 -10px 20px -10px;
+  }
+  
+  /* Inputs & Buttons Touch-Friendly */
+  .input-control { padding: 12px 15px; font-size: 16px; } /* 16px prevents iOS zoom */
+  .btn-primary, .btn-red { padding: 14px 22px; width: 100%; font-size: 16px; }
+  .footer { margin-bottom: 60px; } /* Lift footer above bottom bar */
+}

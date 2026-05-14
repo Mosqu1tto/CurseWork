@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "EgfssQueue.Domain/1.0.0": {
+        "runtime": {
+          "EgfssQueue.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EgfssQueue.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

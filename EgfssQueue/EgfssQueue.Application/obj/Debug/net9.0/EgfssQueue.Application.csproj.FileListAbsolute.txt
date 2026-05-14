@@ -1,0 +1,15 @@
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Application\bin\Debug\net9.0\EgfssQueue.Application.deps.json
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Application\bin\Debug\net9.0\EgfssQueue.Application.dll
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Application\bin\Debug\net9.0\EgfssQueue.Application.pdb
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Application\bin\Debug\net9.0\EgfssQueue.Domain.dll
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Application\bin\Debug\net9.0\EgfssQueue.Domain.pdb
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Application\obj\Debug\net9.0\EgfssQueue.Application.csproj.AssemblyReference.cache
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Application\obj\Debug\net9.0\EgfssQueue.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Application\obj\Debug\net9.0\EgfssQueue.Application.AssemblyInfoInputs.cache
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Application\obj\Debug\net9.0\EgfssQueue.Application.AssemblyInfo.cs
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Application\obj\Debug\net9.0\EgfssQueue.Application.csproj.CoreCompileInputs.cache
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Application\obj\Debug\net9.0\EgfssQue.75E0E4ED.Up2Date
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Application\obj\Debug\net9.0\EgfssQueue.Application.dll
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Application\obj\Debug\net9.0\refint\EgfssQueue.Application.dll
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Application\obj\Debug\net9.0\EgfssQueue.Application.pdb
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Application\obj\Debug\net9.0\ref\EgfssQueue.Application.dll
