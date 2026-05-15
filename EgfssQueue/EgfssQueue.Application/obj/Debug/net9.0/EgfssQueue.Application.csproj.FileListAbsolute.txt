@@ -13,3 +13,4 @@ C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Application\obj\De
 C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Application\obj\Debug\net9.0\refint\EgfssQueue.Application.dll
 C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Application\obj\Debug\net9.0\EgfssQueue.Application.pdb
 C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Application\obj\Debug\net9.0\ref\EgfssQueue.Application.dll
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Application\obj\Debug\net9.0\EgfssQueue.Application.sourcelink.json

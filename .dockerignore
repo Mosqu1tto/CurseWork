@@ -1,0 +1,16 @@
+# Секреты — не коммить в git
+.env
+
+# .NET build артефакты
+EgfssQueue/EgfssQueue.WebApi/bin/
+EgfssQueue/EgfssQueue.WebApi/obj/
+EgfssQueue/EgfssQueue.Application/bin/
+EgfssQueue/EgfssQueue.Application/obj/
+EgfssQueue/EgfssQueue.Domain/bin/
+EgfssQueue/EgfssQueue.Domain/obj/
+EgfssQueue/EgfssQueue.Infrastructure/bin/
+EgfssQueue/EgfssQueue.Infrastructure/obj/
+
+# Node modules
+EgfssQueue/EgfssQueue.Frontend/node_modules/
+EgfssQueue/EgfssQueue.Frontend/dist/

@@ -1,0 +1,67 @@
+services:
+
+  # ── PostgreSQL ──────────────────────────────────────────────────────────────
+  postgres:
+    image: postgres:16-alpine
+    container_name: egfss_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB:       EgfssQueueDb
+      POSTGRES_USER:     postgres
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-StrongPass123!}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - egfss_net
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d EgfssQueueDb"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ── ASP.NET Core API ────────────────────────────────────────────────────────
+  api:
+    build:
+      context: ./EgfssQueue         # папка с .sln и всеми проектами
+      dockerfile: EgfssQueue.WebApi/Dockerfile
+    container_name: egfss_api
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ConnectionStrings__DefaultConnection: >
+        Host=postgres;Port=5432;Database=EgfssQueueDb;
+        Username=postgres;Password=${DB_PASSWORD:-StrongPass123!}
+      Jwt__Key:      ${JWT_KEY:-EgfssQueueSuperSecretKey2026ForJwtTokens!}
+      Jwt__Issuer:   EgfssQueue
+      Jwt__Audience: EgfssQueueUsers
+      Email__SmtpHost:  smtp.gmail.com
+      Email__SmtpPort:  "587"
+      Email__From:      ${EMAIL_FROM}
+      Email__FromName:  "ЕГФСС ПМР"
+      Email__Password:  ${EMAIL_PASSWORD}
+    networks:
+      - egfss_net
+
+  # ── Vue Frontend (Nginx) ────────────────────────────────────────────────────
+  frontend:
+    build:
+      context: ./EgfssQueue/EgfssQueue.Frontend
+      dockerfile: Dockerfile
+    container_name: egfss_frontend
+    restart: unless-stopped
+    depends_on:
+      - api
+    ports:
+      - "80:80"          # публичный порт — сайт доступен на http://<IP>
+    networks:
+      - egfss_net
+
+volumes:
+  postgres_data:
+
+networks:
+  egfss_net:
+    driver: bridge

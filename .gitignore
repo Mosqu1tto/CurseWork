@@ -1,0 +1,96 @@
+# ============================================================
+#  .NET / ASP.NET Core
+# ============================================================
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+*.rsuser
+
+# Publish output
+publish/
+out/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Entity Framework
+*.db
+*.mdf
+*.ldf
+
+# dotnet secrets
+**/secrets.json
+**/appsettings.Development.json
+
+# ============================================================
+#  Vue 3 / Vite / Node
+# ============================================================
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Vite cache
+.vite/
+
+# npm / yarn / pnpm logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ============================================================
+#  Docker
+# ============================================================
+# НЕ игнорируй docker-compose.yml и Dockerfile — они нужны!
+# Но игнорируй переменные среды с секретами:
+.env
+.env.local
+.env.*.local
+
+# ============================================================
+#  IDE — JetBrains Rider
+# ============================================================
+.idea/
+*.iml
+
+# ============================================================
+#  IDE — Visual Studio Code
+# ============================================================
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# ============================================================
+#  Windows
+# ============================================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ============================================================
+#  macOS (если кто-то откроет проект на маке)
+# ============================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ============================================================
+#  Логи и временные файлы
+# ============================================================
+*.log
+*.tmp
+*.temp
+*.swp
+*.bak

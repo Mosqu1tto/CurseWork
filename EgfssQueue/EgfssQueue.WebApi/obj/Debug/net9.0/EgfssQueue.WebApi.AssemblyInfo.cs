@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EgfssQueue.WebApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+31167d29c1a98c7c210f80b299dcdcaf5b3c4167")]
 [assembly: System.Reflection.AssemblyProductAttribute("EgfssQueue.WebApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EgfssQueue.WebApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

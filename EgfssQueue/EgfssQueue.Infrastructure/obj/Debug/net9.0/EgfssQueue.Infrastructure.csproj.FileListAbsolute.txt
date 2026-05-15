@@ -34,3 +34,4 @@ C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Infrastructure\bin
 C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Infrastructure\bin\Debug\net9.0\LatoFont\Lato-Thin.ttf
 C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Infrastructure\bin\Debug\net9.0\LatoFont\Lato-ThinItalic.ttf
 C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Infrastructure\bin\Debug\net9.0\LatoFont\OFL.txt
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Infrastructure\obj\Debug\net9.0\EgfssQueue.Infrastructure.sourcelink.json

@@ -9,3 +9,4 @@ C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Domain\obj\Debug\n
 C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Domain\obj\Debug\net9.0\refint\EgfssQueue.Domain.dll
 C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Domain\obj\Debug\net9.0\EgfssQueue.Domain.pdb
 C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Domain\obj\Debug\net9.0\ref\EgfssQueue.Domain.dll
+C:\Users\Mosquitto\Documents\СurseWork\EgfssQueue\EgfssQueue.Domain\obj\Debug\net9.0\EgfssQueue.Domain.sourcelink.json

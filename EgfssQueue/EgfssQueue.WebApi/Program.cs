@@ -53,11 +53,28 @@ builder.Services.AddCors(options =>
 
 var app = builder.Build();
 
-// Seed initial data
+// Seed initial data (with retry — postgres may not be ready immediately in Docker)
 using (var scope = app.Services.CreateScope())
 {
     var context = scope.ServiceProvider.GetRequiredService<ApplicationDbContext>();
-    EgfssQueue.WebApi.DbSeeder.Seed(context);
+    var logger  = scope.ServiceProvider.GetRequiredService<ILogger<Program>>();
+
+    const int maxRetries = 10;
+    for (int attempt = 1; attempt <= maxRetries; attempt++)
+    {
+        try
+        {
+            EgfssQueue.WebApi.DbSeeder.Seed(context);
+            logger.LogInformation("Database seeded successfully.");
+            break;
+        }
+        catch (Exception ex) when (attempt < maxRetries)
+        {
+            logger.LogWarning("DB not ready (attempt {Attempt}/{Max}): {Message}. Retrying in 3s...",
+                attempt, maxRetries, ex.Message);
+            Thread.Sleep(3000);
+        }
+    }
 }
 
 // Configure the HTTP request pipeline.
