@@ -55,7 +55,7 @@ services:
     depends_on:
       - api
     ports:
-      - "80:80"          # публичный порт — сайт доступен на http://<IP>
+      - "8080:80"       # публичный порт — сайт доступен на http://<IP>:8080
     networks:
       - egfss_net
 
